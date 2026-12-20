@@ -1,3 +1,4 @@
+<img width="3840" height="2100" alt="Unbenannt" src="https://github.com/user-attachments/assets/58a4a80d-0dc3-469d-8202-ced8b0b80b65" />
 # SHD Tactical Command Center
 
 Ein Planungs- und Fortschrittswerkzeug für **Tom Clancy's The Division 2**, als Windows-Programm.
