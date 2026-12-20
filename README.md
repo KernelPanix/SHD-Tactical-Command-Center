@@ -1,10 +1,10 @@
-<img width="3840" height="2100" alt="Unbenannt" src="https://github.com/user-attachments/assets/58a4a80d-0dc3-469d-8202-ced8b0b80b65" />
+
 # SHD Tactical Command Center
 
 Ein Planungs- und Fortschrittswerkzeug für **Tom Clancy's The Division 2**, als Windows-Programm.
 
 > **Inoffizielles Fan-Projekt.** Dieses Programm steht in keiner Verbindung zu Ubisoft oder Massive Entertainment. *The Division 2* und alle zugehörigen Namen und Marken gehören ihren Inhabern.
-
+<img width="3840" height="2100" alt="Unbenannt" src="https://github.com/user-attachments/assets/58a4a80d-0dc3-469d-8202-ced8b0b80b65" />
 ## Was das Programm kann
 
 - **Know-How verfolgen:** Du trägst den Rang deiner Items ein und siehst, wie weit du bis Know-How-Stufe 30 bist. Die Zeile "Ziel Stufe 30" zeigt, wie viele Ränge und mindestens wie viele Items noch fehlen. Ein Klick darauf öffnet die Top-Items-Liste mit den Items, die am meisten Fortschritt bringen.
