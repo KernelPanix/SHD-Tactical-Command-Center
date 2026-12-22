@@ -29,10 +29,6 @@ Du brauchst **kein Python**.
 - Der erste Start dauert etwas länger als die folgenden.
 - Deine Daten liegen im Ordner `Dokumente\SHD Tactical Command Center`. Dort kannst du sie bei Bedarf sichern.
 
-## Beta-Stand
-
-Das Programm ist in der Beta. Werte aus der Community-Tabelle gelten als **ungeprüft**, bis du sie selbst bestätigst. Eigene Werte werden nie automatisch überschrieben. Dein Spielfortschritt verlässt dein Gerät nicht.
-
 ## Fehler und Wünsche
 
 Bitte über **Issues** auf GitHub melden, am einfachsten mit dem Fehler-melden-Knopf im Programm.
