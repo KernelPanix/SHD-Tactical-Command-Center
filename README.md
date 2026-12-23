@@ -18,8 +18,6 @@ Ein Planungs- und Fortschrittswerkzeug für **Tom Clancy's The Division 2**, als
 
 ## Installation
 
-Du brauchst **kein Python**.
-
 1. Unter **Releases** die Datei `SHD Tactical Command Center.exe` herunterladen.
 2. Die EXE starten.
 
